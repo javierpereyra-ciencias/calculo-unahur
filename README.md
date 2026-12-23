@@ -14,10 +14,11 @@ Cada ejercicio está resuelto inciso por inciso, con la idea que lo destraba y l
 | 2 | Funciones y plano cartesiano | Pendiente |
 | **3** | **Inyectividad, sobreyectividad, inversa y composición** | **[Ver](unidad-3/README.md) · [PDF](unidad-3/unidad-3.pdf)** |
 | **4** | **Funciones polinómicas, racionales, exponenciales, logarítmicas y trigonométricas** | **[Ver](unidad-4/README.md) · [PDF](unidad-4/unidad-4.pdf)** |
-| 5 | Límites | Pendiente |
+| **5** | **Límites** | **[Ver](unidad-5/README.md) · [PDF](unidad-5/unidad-5.pdf)** |
 | 6 | Continuidad | Pendiente |
 | 7 | Derivadas | Pendiente |
 | 8 | Teoremas con derivadas | Pendiente |
+| 9 | Estudio completo de funciones | Pendiente |
 
 ## Cómo usarlo
 
