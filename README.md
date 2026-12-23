@@ -10,15 +10,15 @@ Cada ejercicio está resuelto inciso por inciso, con la idea que lo destraba y l
 
 | Unidad | Tema | Soluciones |
 |:-:|---|---|
-| 1 | Propiedades básicas de los números reales | Pendiente |
-| 2 | Funciones y plano cartesiano | Pendiente |
+| **1** | **Propiedades básicas de los números reales** | **[Ver](unidad-1/README.md) · [PDF](unidad-1/unidad-1.pdf)** |
+| **2** | **Funciones y plano cartesiano** | **[Ver](unidad-2/README.md) · [PDF](unidad-2/unidad-2.pdf)** |
 | **3** | **Inyectividad, sobreyectividad, inversa y composición** | **[Ver](unidad-3/README.md) · [PDF](unidad-3/unidad-3.pdf)** |
 | **4** | **Funciones polinómicas, racionales, exponenciales, logarítmicas y trigonométricas** | **[Ver](unidad-4/README.md) · [PDF](unidad-4/unidad-4.pdf)** |
 | **5** | **Límites** | **[Ver](unidad-5/README.md) · [PDF](unidad-5/unidad-5.pdf)** |
 | **6** | **Continuidad** | **[Ver](unidad-6/README.md) · [PDF](unidad-6/unidad-6.pdf)** |
 | **7** | **Derivadas** | **[Ver](unidad-7/README.md) · [PDF](unidad-7/unidad-7.pdf)** |
 | **8** | **Teoremas con derivadas** | **[Ver](unidad-8/README.md) · [PDF](unidad-8/unidad-8.pdf)** |
-| 9 | Estudio completo de funciones | Pendiente |
+| **9** | **Estudio completo de funciones** | **[Ver](unidad-9/README.md) · [PDF](unidad-9/unidad-9.pdf)** |
 
 ## Cómo usarlo
 

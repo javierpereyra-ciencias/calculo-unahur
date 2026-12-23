@@ -37,7 +37,7 @@ async function pdf(n) {
   const extra = `.markdown-body{font-size:11.5px} summary{list-style:none;color:#1d4ed8;margin-bottom:6px} summary::marker{content:''}
     ul,ol{break-inside:avoid}
     details>:last-child,article>:last-child{margin-bottom:0 !important}
-    h3,h2,h3+p,p:has(+table),summary,p:has(+ p > .katex-display),p:has(+ p > img){break-after:avoid}
+    h2,h3,h4,h3+p,h4+p:has(+table),p:has(+table),summary,p:has(+ p > .katex-display),p:has(+ p > img){break-after:avoid}
     p:has(> .katex-display){break-inside:avoid;padding-top:4px} .katex-display,img,table,blockquote{break-inside:avoid}
     .markdown-body img{display:block;margin:8px auto;max-height:95mm}
     .markdown-body .katex{font-size:1.12em} .markdown-body hr{height:1px}`;
