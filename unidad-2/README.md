@@ -27,13 +27,10 @@ Los números de ejercicio son los de la guía de problemas de Cálculo 2026. Las
 
 Sean $`A = \{1, 2, 3, 4, 5\}`$ y $`B`$ el conjunto formado por rojo, azul, blanco, verde y amarillo. Decidir cuáles de estas correspondencias de $`A`$ en $`B`$ son funciones.
 
-| x | a) f | b) g | c) h | d) i |
-|:-:|:-:|:-:|:-:|:-:|
-| 1 | rojo | blanco | rojo | azul y verde |
-| 2 | azul | azul | rojo | blanco |
-| 3 | blanco | — | azul | rojo |
-| 4 | verde | rojo | amarillo | amarillo |
-| 5 | amarillo | verde | verde | azul |
+- **a)** $`f`$: 1&nbsp;→&nbsp;rojo, 2&nbsp;→&nbsp;azul, 3&nbsp;→&nbsp;blanco, 4&nbsp;→&nbsp;verde, 5&nbsp;→&nbsp;amarillo
+- **b)** $`g`$: 1&nbsp;→&nbsp;blanco, 2&nbsp;→&nbsp;azul, 4&nbsp;→&nbsp;rojo, 5&nbsp;→&nbsp;verde
+- **c)** $`h`$: 1&nbsp;→&nbsp;rojo, 2&nbsp;→&nbsp;rojo, 3&nbsp;→&nbsp;azul, 4&nbsp;→&nbsp;amarillo, 5&nbsp;→&nbsp;verde
+- **d)** $`i`$: 1&nbsp;→&nbsp;azul, 1&nbsp;→&nbsp;verde, 2&nbsp;→&nbsp;blanco, 3&nbsp;→&nbsp;rojo, 4&nbsp;→&nbsp;amarillo, 5&nbsp;→&nbsp;azul
 
 <details>
 <summary><b>Ver solución</b></summary>
