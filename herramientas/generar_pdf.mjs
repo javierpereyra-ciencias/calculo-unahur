@@ -17,7 +17,9 @@ export function aHtml(archivo, { tema = 'light', abierto = false, extra = '' } =
     formulas.push(katex.renderToString(tex, { displayMode, throwOnError: true, strict: 'ignore' }));
     return `@@F${formulas.length - 1}@@`;
   };
-  md = md.replace(/^```math\n([\s\S]*?)\n```$/gm, (_, t) => guardar(t, true))
+  // GitHub no dibuja los bloques ```math dentro de <details>: las fórmulas grandes
+  // van en línea con \displaystyle, centradas con un <div>.
+  md = md.replace(/^<div align="center">\n\n\$`\\displaystyle (.+)`\$\n\n<\/div>$/gm, (_, t) => guardar(t, true))
     .replace(/\$`([^`]+)`\$/g, (_, t) => guardar(t, false));
   let html = marked.parse(md).replace(/@@F(\d+)@@/g, (_, i) => formulas[+i]);
   if (abierto) html = html.replace(/<details>/g, '<details open>');
