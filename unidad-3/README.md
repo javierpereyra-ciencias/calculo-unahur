@@ -56,7 +56,7 @@ $`\displaystyle \begin{gathered} \tfrac{1}{4}x^5 - 10x^3 + 4x = 0 \\[6pt] \iff x
 
 </div>
 
-Una solución es $`x = 0`$. Las otras salen de $`x^2 = 20 \pm \sqrt{384}`$, es decir, $`x \approx \pm 0{,}64`$ y $`x \approx \pm 6{,}29`$.
+Una solución es $`x = 0`$. Las otras salen de $`x^2 = 20 \pm \sqrt{384}`$, es decir, $`x \approx \pm 0\text{,}64`$ y $`x \approx \pm 6\text{,}29`$.
 
 **c) No es inyectiva.** Buscamos otro punto que valga lo mismo que $`f(0) = -\frac{6}{7}`$:
 
@@ -66,7 +66,7 @@ $`\displaystyle \begin{gathered} \frac{3x^4 + 2x^3 + 6}{x - 7} = -\frac{6}{7} \\
 
 </div>
 
-Además de $`x = 0`$, el polinomio $`q(x) = 21x^3 + 14x^2 + 6`$ tiene una raíz entre $`-1`$ y $`-0{,}9`$, porque $`q(-1) = -1 < 0`$ y $`q(-0{,}9) \approx 2{,}03 > 0`$. Esa raíz es $`x \approx -0{,}97`$. Entonces $`f(-0{,}97) \approx f(0)`$, con dos entradas distintas.
+Además de $`x = 0`$, el polinomio $`q(x) = 21x^3 + 14x^2 + 6`$ tiene una raíz entre $`-1`$ y $`-0\text{,}9`$, porque $`q(-1) = -1 < 0`$ y $`q(-0\text{,}9) \approx 2\text{,}03 > 0`$. Esa raíz es $`x \approx -0\text{,}97`$. Entonces $`f(-0\text{,}97) \approx f(0)`$, con dos entradas distintas.
 
 **d) No es inyectiva.** Para $`x \leq 2`$ la función es constante: $`f(0) = f(1) = 5`$.
 
@@ -426,7 +426,7 @@ Una pelota se lanza hacia arriba. Su altura en metros a los $`t`$ segundos es $`
 
 <div align="center">
 
-$`\displaystyle \begin{gathered} t_v = -\frac{b}{2a} = -\frac{20}{2 \cdot (-5)} = 2 \\[6pt] h(2) = -20 + 40 + \tfrac{3}{2} = 21{,}5 \end{gathered}`$
+$`\displaystyle \begin{gathered} t_v = -\frac{b}{2a} = -\frac{20}{2 \cdot (-5)} = 2 \\[6pt] h(2) = -20 + 40 + \tfrac{3}{2} = 21\text{,}5 \end{gathered}`$
 
 </div>
 
@@ -436,13 +436,13 @@ $`\displaystyle \begin{gathered} t_v = -\frac{b}{2a} = -\frac{20}{2 \cdot (-5)} 
 
 ![Altura de la pelota en función del tiempo](img/3-8-pelota.png)
 
-**b) No es inyectiva.** De la tabla, $`h(0) = h(4) = 1{,}5`$. Tiene sentido físico: la pelota pasa por la misma altura una vez al subir y otra al bajar.
+**b) No es inyectiva.** De la tabla, $`h(0) = h(4) = 1\text{,}5`$. Tiene sentido físico: la pelota pasa por la misma altura una vez al subir y otra al bajar.
 
-**c)** En el gráfico, la curva corta el eje horizontal **cerca de los 4,1 segundos**. Para comprobarlo resolvemos $`h(t) = 0`$. Como $`h(t) = -5(t - 2)^2 + 21{,}5`$:
+**c)** En el gráfico, la curva corta el eje horizontal **cerca de los 4,1 segundos**. Para comprobarlo resolvemos $`h(t) = 0`$. Como $`h(t) = -5(t - 2)^2 + 21\text{,}5`$:
 
 <div align="center">
 
-$`\displaystyle \begin{gathered} (t - 2)^2 = \frac{21{,}5}{5} = 4{,}3 \\[6pt] t = 2 \pm \sqrt{4{,}3} \\[6pt] t_1 \approx -0{,}07 \quad \text{y} \quad t_2 \approx 4{,}07 \end{gathered}`$
+$`\displaystyle \begin{gathered} (t - 2)^2 = \frac{21\text{,}5}{5} = 4\text{,}3 \\[6pt] t = 2 \pm \sqrt{4\text{,}3} \\[6pt] t_1 \approx -0\text{,}07 \quad \text{y} \quad t_2 \approx 4\text{,}07 \end{gathered}`$
 
 </div>
 
@@ -470,15 +470,15 @@ Una caja de 10 cm de largo, 8 cm de ancho y 6 cm de alto se sumerge en un líqui
 
 <div align="center">
 
-$`\displaystyle \begin{gathered} l(t) = 10 - 0{,}1t \\[6pt] a(t) = 8 - 0{,}05t \\[6pt] h(t) = 6 - 0{,}02t \end{gathered}`$
+$`\displaystyle \begin{gathered} l(t) = 10 - 0\text{,}1t \\[6pt] a(t) = 8 - 0\text{,}05t \\[6pt] h(t) = 6 - 0\text{,}02t \end{gathered}`$
 
 </div>
 
 *Dominio.* El tiempo empieza en $`0`$ y ninguna medida puede ser negativa:
 
-- el largo se anula en $`t = \frac{10}{0{,}1} = 100`$
-- el ancho se anularía en $`t = \frac{8}{0{,}05} = 160`$
-- el alto se anularía en $`t = \frac{6}{0{,}02} = 300`$
+- el largo se anula en $`t = \frac{10}{0\text{,}1} = 100`$
+- el ancho se anularía en $`t = \frac{8}{0\text{,}05} = 160`$
+- el alto se anularía en $`t = \frac{6}{0\text{,}02} = 300`$
 
 El largo se termina primero. Por eso el dominio de las tres es $`[0, 100]`$:
 
@@ -492,7 +492,7 @@ $`\displaystyle \begin{gathered} l : [0, 100] \to [0, 10] \\[6pt] a : [0, 100] \
 
 <div align="center">
 
-$`\displaystyle \begin{gathered} v : [0, 100] \to [0, 480] \\[6pt] v(t) = (10 - 0{,}1t)(8 - 0{,}05t)(6 - 0{,}02t) \end{gathered}`$
+$`\displaystyle \begin{gathered} v : [0, 100] \to [0, 480] \\[6pt] v(t) = (10 - 0\text{,}1t)(8 - 0\text{,}05t)(6 - 0\text{,}02t) \end{gathered}`$
 
 </div>
 
@@ -500,7 +500,7 @@ Desarrollado:
 
 <div align="center">
 
-$`\displaystyle v(t) = 480 - 9{,}4t + 0{,}056t^2 - 0{,}0001t^3`$
+$`\displaystyle v(t) = 480 - 9\text{,}4t + 0\text{,}056t^2 - 0\text{,}0001t^3`$
 
 </div>
 
@@ -618,7 +618,7 @@ El dominio es $`ℕ`$ porque se cuentan moléculas enteras. *Verificación:* $`P
 
 <div align="center">
 
-$`\displaystyle \begin{gathered} 135\,000\,n^2 \leq 1\,000\,000 \\[6pt] \implies n^2 \leq 7{,}41 \\[6pt] \implies n \leq 2{,}72 \end{gathered}`$
+$`\displaystyle \begin{gathered} 135\,000\,n^2 \leq 1\,000\,000 \\[6pt] \implies n^2 \leq 7\text{,}41 \\[6pt] \implies n \leq 2\text{,}72 \end{gathered}`$
 
 </div>
 
@@ -638,7 +638,7 @@ Ahora repartimos el almacenamiento entre los píxeles. El resultado depende de c
 
 <div align="center">
 
-$`\displaystyle \frac{320 \cdot 10^9}{12{,}15 \cdot 10^9} \approx 26{,}3 \text{ bits por píxel}`$
+$`\displaystyle \frac{320 \cdot 10^9}{12\text{,}15 \cdot 10^9} \approx 26\text{,}3 \text{ bits por píxel}`$
 
 </div>
 
@@ -648,7 +648,7 @@ Alcanza para el formato de 24 bits, pero no para el de 48. El máximo es $`2^{24
 
 <div align="center">
 
-$`\displaystyle \frac{40 \cdot 10^9}{12{,}15 \cdot 10^9} \approx 3{,}3 \text{ bits por píxel}`$
+$`\displaystyle \frac{40 \cdot 10^9}{12\text{,}15 \cdot 10^9} \approx 3\text{,}3 \text{ bits por píxel}`$
 
 </div>
 
