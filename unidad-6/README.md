@@ -181,7 +181,7 @@ Usar el teorema de Bolzano para encontrar las raíces, exactas o aproximadas, de
 - **a)** $`x^3 - 15x^2 - 3x + 45`$
 - **b)** $`x^3 - 5x^2 - 6x + 30`$
 - **c)** $`x^3 - 1\text{,}2x^2 - 1\text{,}3x + 1\text{,}56`$
-- **d)** $`x^5 - 6\text{,}5x^4 - 10\text{,}27x^3 + 84\text{,}593x^2 + 2\text{,}1402x - 121\text{,}026`$
+- **d)** $`x^5 - 6\text{,}5x^4 - 10\text{,}27x^3`$ $`{} + 84\text{,}593x^2 + 2\text{,}1402x - 121\text{,}026`$
 
 <details>
 <summary><b>Ver solución</b></summary>
