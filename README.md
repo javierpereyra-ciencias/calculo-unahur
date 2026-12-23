@@ -13,7 +13,7 @@ Cada ejercicio está resuelto inciso por inciso, con la idea que lo destraba y l
 | 1 | Propiedades básicas de los números reales | Pendiente |
 | 2 | Funciones y plano cartesiano | Pendiente |
 | **3** | **Inyectividad, sobreyectividad, inversa y composición** | **[Ver](unidad-3/README.md) · [PDF](unidad-3/unidad-3.pdf)** |
-| 4 | Funciones polinómicas, racionales, exponenciales, logarítmicas y trigonométricas | Pendiente |
+| **4** | **Funciones polinómicas, racionales, exponenciales, logarítmicas y trigonométricas** | **[Ver](unidad-4/README.md) · [PDF](unidad-4/unidad-4.pdf)** |
 | 5 | Límites | Pendiente |
 | 6 | Continuidad | Pendiente |
 | 7 | Derivadas | Pendiente |
