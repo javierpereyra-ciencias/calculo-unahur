@@ -47,6 +47,7 @@ async function pdf(n) {
     .replace(/<p><a href="\.\.\/README\.md">[\s\S]*?<\/p>/g, '')
     .replace(' Intentá resolver cada ejercicio antes de abrir la solución.', '')
     .replaceAll('Ver solución', 'Solución')
+    .replaceAll('href="../', 'href="https://github.com/javierpereyra-ciencias/calculo-unahur/blob/main/')
     .replace(/<hr>\s*<\/article>/, '</article>')
     .replace('</h1>', `</h1>${aviso}`)
     .replace('</head>', `<title>Cálculo · Unidad ${n} · Ejercicios resueltos</title></head>`);
